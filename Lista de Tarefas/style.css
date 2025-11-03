@@ -1,0 +1,138 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #331F19; 
+}
+.container {
+    text-align: center;
+    background-color: #CBBBA7;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 600px;
+    border: 2px solid #8B7D70;
+}
+h1 {
+    color: #331F19;
+}
+p {
+    color: #331F19;
+    font-size: 1.1em;
+}
+button {
+    background-color: #60041A;
+    color: #F4F0EA;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s ease;
+    margin-top: 10px;
+}
+button:hover {
+    background-color: #A34743;
+}
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+ul li {
+    background-color: #F4F0EA;
+    color: #331F19;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+
+    /* Alinhando texto e botões*/
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+
+/* Estilo para o campo de entrada */
+input[type="text"] {
+    padding: 10px;
+    width: 80%;
+    max-width: 500px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border: 2px solid #8B7D70;
+    border-radius: 5px;
+    font-size: 1em;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1);
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+input[type="text"]:focus {
+    border-color: #60041A;
+    box-shadow: inset 0 2px 4px rgba(96, 4, 26, 0.3);
+}
+
+/*REQ 2: Cores de status(sucesso e erro)*/
+#mensagem.sucesso{
+    color: #28a745;
+    font-weight: bold;
+}
+#mensagem.erro{
+    color: #dc3545;
+    font-weight: bold;
+}
+#mensagem.tarefa-atualizada{
+    color: #28a745;
+    font-weight: bold;
+}
+
+
+/* Estilo para o texto da tarefa(para crescer e empurrar os botões)*/
+.texto-tarefa{
+    flex-grow: 1; /*Faz o texto ocupar o espaço disponível*/
+    text-align: left;/* alinha o texto à esquerda*/
+}
+
+/*REQ 3 & 4: Estilos para os botões de excluir e editar*/
+.btn-acao{
+    background-color: #8b7d70;
+    color: #f4f0e4;
+    border: none;
+    padding: 5px 8px;
+    font-size: 0.9em;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-left: 5px;
+    transition: background-color 0.2s ease;
+}
+.btn-acao:hover{
+    background-color: #331f19;
+}
+
+/*Campo de input para edição*/
+.input-edicao{
+    flex-grow: 1;
+    padding: 5px;
+    border: 1px solid #8b7d70;
+    border-radius: 4px;
+}
+.arrastando{
+    opacity: 0.5;
+    background-color: #8b7d70;
+    border: 2px dashed #331f19;
+}
+.icone-tarefa{
+    margin-right: 10px;
+    font-size: 1.2em;
+    opacity: 0; /* torna o icone transparente*/
+    transition: opacity 0.3s ease; /* transição suave*/
+    cursor: pointer; /* indica que é clicável*/
+}
+#listaTarefas li:hover .icone-tarefa{
+   opacity: 1;
+}
